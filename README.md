@@ -38,12 +38,10 @@
   <img src="./profile-assets/title-connect.svg" width="100%" alt="Let's build something together"/>
 </p>
 
-<!-- Put your real LinkedIn, email and X links in the three badges below. -->
 <p align="center">
   <a href="https://github.com/ravi-kushwah-it"><img src="https://img.shields.io/badge/GitHub-Follow-2f7bff?style=for-the-badge&logo=github&logoColor=white&labelColor=0a1336" alt="GitHub"/></a>
-  <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1336" alt="LinkedIn"/></a>
-  <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-Write%20to%20me-22d3ee?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a1336" alt="Email"/></a>
-  <a href="https://x.com"><img src="https://img.shields.io/badge/X-Follow-8b5cf6?style=for-the-badge&logo=x&logoColor=white&labelColor=0a1336" alt="X"/></a>
+  <a href="https://www.linkedin.com/in/ravi-kushwah-1846b8134/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1336" alt="LinkedIn"/></a>
+  <a href="https://x.com/RaviKushwa44238"><img src="https://img.shields.io/badge/X-Follow-8b5cf6?style=for-the-badge&logo=x&logoColor=white&labelColor=0a1336" alt="X"/></a>
 </p>
 
 <p align="center">
