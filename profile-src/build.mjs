@@ -24,12 +24,12 @@ fs.mkdirSync(CACHE, { recursive: true });
 const PROFILE = {
   first: 'Ravi',
   last: 'Kushwah',
-  roles: ['Full Stack Developer', 'AI SaaS Developer', 'Software Automation Engineer'],
+  roles: ['Senior Backend Developer', 'AI SaaS Developer', 'Automation Engineer'],
   tagline: 'Building intelligent software, creating digital products.',
   pills: [
     { icon: 'dot', label: 'Open to work' },
     { icon: 'shield', label: 'Learning cyber security' },
-    { icon: 'sparkle', label: '16 products shipped' },
+    { icon: 'sparkle', label: '20+ live apps' },
   ],
   motto: 'Code. Create. Innovate. Repeat.',
 };

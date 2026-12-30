@@ -1,7 +1,7 @@
 <!-- Profile cards are SVG files in profile-assets/. -->
 
 <div align="center">
-  <img src="./profile-assets/header.svg" width="100%" alt="Ravi Kushwah. Full Stack Developer, AI SaaS Developer, Software Automation Engineer. Building intelligent software, creating digital products. Open to work, learning cyber security, 16 products shipped."/>
+  <img src="./profile-assets/header.svg" width="100%" alt="Ravi Kushwah. Senior Backend Developer, AI SaaS Developer, Automation Engineer. Building intelligent software, creating digital products. Open to work, learning cyber security, 20+ live apps."/>
 </div>
 
 <p align="center">
