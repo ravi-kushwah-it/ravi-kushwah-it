@@ -5,6 +5,10 @@
 </div>
 
 <p align="center">
+  <a href="https://ravi-kushwah-it.github.io/"><img src="https://img.shields.io/badge/Portfolio-ravi--kushwah--it.github.io-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a1336" alt="Portfolio: ravi-kushwah-it.github.io"/></a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=ravi-kushwah-it&style=for-the-badge&color=22d3ee&labelColor=0a1336&label=Profile%20views" alt="Profile views"/>
   <a href="https://github.com/ravi-kushwah-it?tab=followers"><img src="https://img.shields.io/github/followers/ravi-kushwah-it?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=2f7bff&labelColor=0a1336" alt="Followers"/></a>
 </p>
@@ -39,6 +43,7 @@
 </p>
 
 <p align="center">
+  <a href="https://ravi-kushwah-it.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a1336" alt="Portfolio"/></a>
   <a href="https://github.com/ravi-kushwah-it"><img src="https://img.shields.io/badge/GitHub-Follow-2f7bff?style=for-the-badge&logo=github&logoColor=white&labelColor=0a1336" alt="GitHub"/></a>
   <a href="https://www.linkedin.com/in/ravi-kushwah-1846b8134/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a1336" alt="LinkedIn"/></a>
   <a href="https://x.com/RaviKushwa44238"><img src="https://img.shields.io/badge/X-Follow-8b5cf6?style=for-the-badge&logo=x&logoColor=white&labelColor=0a1336" alt="X"/></a>
