@@ -5,10 +5,6 @@
 </div>
 
 <p align="center">
-  <a href="https://ravi-kushwah-it.github.io/"><img src="https://img.shields.io/badge/Portfolio-ravi--kushwah--it.github.io-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0a1336" alt="Portfolio: ravi-kushwah-it.github.io"/></a>
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=ravi-kushwah-it&style=for-the-badge&color=22d3ee&labelColor=0a1336&label=Profile%20views" alt="Profile views"/>
   <a href="https://github.com/ravi-kushwah-it?tab=followers"><img src="https://img.shields.io/github/followers/ravi-kushwah-it?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=2f7bff&labelColor=0a1336" alt="Followers"/></a>
 </p>
